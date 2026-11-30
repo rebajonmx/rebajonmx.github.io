@@ -1,4 +1,4 @@
-# Sugerencias de ofertas · 26 de noviembre de 2026
+# Sugerencias de ofertas · 30 de noviembre de 2026
 
 0 productos de los **más vendidos** de Mercado Libre con **25% o más** de descuento hoy,
 que todavía no están en la página. Las genera solo el sistema (API oficial de Mercado Libre).
