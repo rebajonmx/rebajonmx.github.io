@@ -986,5 +986,33 @@
    "instagram": "6b0d87dde3ada334c9cfd1f0"
   },
   "errores": []
+ },
+ {
+  "fecha": "2026-11-30 21:11",
+  "concepto": "top-categoria",
+  "tema": "rosa",
+  "categoria": "Juguetes",
+  "archivo": "video-20261130-2109.mp4",
+  "rebi": "",
+  "buffer": {
+   "tiktok": "6b0e3ad3d9c179bf354a5655",
+   "facebook": "6b0e3ae048bc0a8b6ed560e3",
+   "instagram": "6b0e3aeb10c83b182a874423"
+  },
+  "errores": []
+ },
+ {
+  "fecha": "2026-11-30 21:12",
+  "concepto": "carrusel",
+  "tema": "blanco",
+  "categoria": "",
+  "archivo": "carrusel-20261130-2110-1.jpg",
+  "rebi": "",
+  "buffer": {
+   "tiktok": "6b0e3af6ea667602cb80b66b",
+   "facebook": "6b0e3b0010c83b182a8749fb",
+   "instagram": "6b0e3b0bea667602cb80c123"
+  },
+  "errores": []
  }
 ]
