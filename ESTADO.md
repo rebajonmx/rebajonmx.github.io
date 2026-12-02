@@ -1,13 +1,13 @@
 # Estado de Rebajón MX: 🟡 BIEN, CON AVISOS
 
-Última revisión automática: 2026-12-01 09:02 (hora CDMX)
+Última revisión automática: 2026-12-01 21:21 (hora CDMX)
 
 ## Avisos
 - 🟡 51 ofertas con precio por vencer (actualiza sus precios en links.txt): Samsung Galaxy A16 · 128 GB, 4 GB RAM, Smart TV 32" TFL con Android TV, Bocina Bluetooth Aiwa 20 W, resistente al agua, Barra de sonido 160 W con subwoofer, Power bank 42,000 mAh con carga rápida 66 W
 
 ## Correcto
 - 🟢 Página en línea con la fecha de hoy.
-- 🟢 Video del turno en la página: video-20261201-0859.mp4 (HTTP 200).
+- 🟢 Video del turno en la página: video-20261201-2118.mp4 (HTTP 200).
 - 🟢 Publicado en redes vía Buffer.
 - 🟢 49 ofertas vigentes.
 - 🟢 49/49 links de afiliado abren Mercado Libre con tu código de afiliado (blsa6633152).
@@ -16,6 +16,8 @@
 
 | Fecha | Concepto | Color | Redes | Errores |
 |---|---|---|---|---|
+| 2026-12-01 21:20 | carrusel | rosa | tiktok, facebook, instagram | 0 |
+| 2026-12-01 21:20 | rebi-califica (Rebi mujer) | blanco | tiktok, facebook, instagram | 0 |
 | 2026-12-01 09:01 | rebi-adivina (Rebi hombre) | azul | tiktok, facebook, instagram | 0 |
 | 2026-11-30 21:12 | carrusel | blanco | tiktok, facebook, instagram | 0 |
 | 2026-11-30 21:11 | top-categoria | rosa | tiktok, facebook, instagram | 0 |
@@ -24,12 +26,10 @@
 | 2026-11-29 20:24 | regalos-para-ella | rosa | tiktok, facebook, instagram | 0 |
 | 2026-11-29 08:02 | pov-buen-fin | blanco | tiktok, facebook, instagram | 0 |
 | 2026-11-28 20:09 | carrusel | rosa | tiktok, facebook, instagram | 0 |
-| 2026-11-28 20:09 | por-que-confiar | rosa | tiktok, facebook, instagram | 0 |
-| 2026-11-28 08:00 | para-tu-casa | azul | tiktok, facebook, instagram | 0 |
 
-Rebi (voz que se alterna para comparar): hombre: 9, mujer: 8
+Rebi (voz que se alterna para comparar): hombre: 9, mujer: 9
 
-Publicaciones por color: azul: 25, blanco: 25, rosa: 24
+Publicaciones por color: azul: 25, blanco: 26, rosa: 25
 
 Para comparar resultados, mira las visualizaciones de cada video en Buffer (Analytics) o en cada red,
 y cruza con esta tabla (concepto y color). Guía: docs/MANUAL.md → Métricas.

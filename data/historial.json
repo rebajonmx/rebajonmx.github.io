@@ -1028,5 +1028,33 @@
    "instagram": "6b0ee155cfd049ab072f90b3"
   },
   "errores": []
+ },
+ {
+  "fecha": "2026-12-01 21:20",
+  "concepto": "rebi-califica",
+  "tema": "blanco",
+  "categoria": "Deportes",
+  "archivo": "video-20261201-2118.mp4",
+  "rebi": "mujer",
+  "buffer": {
+   "tiktok": "6b0f8e51c64318af5262ea9e",
+   "facebook": "6b0f8e5cc64318af5262ee06",
+   "instagram": "6b0f8e64c64318af5262f659"
+  },
+  "errores": []
+ },
+ {
+  "fecha": "2026-12-01 21:20",
+  "concepto": "carrusel",
+  "tema": "rosa",
+  "categoria": "",
+  "archivo": "carrusel-20261201-2118-1.jpg",
+  "rebi": "",
+  "buffer": {
+   "tiktok": "6b0f8e6ff77e1a4f4aa7df17",
+   "facebook": "6b0f8e7ac64318af5262fcfa",
+   "instagram": "6b0f8e84f77e1a4f4aa7e4d9"
+  },
+  "errores": []
  }
 ]
