@@ -1070,5 +1070,33 @@
    "instagram": "6b1036204a5b2d7f9f834d8c"
   },
   "errores": []
+ },
+ {
+  "fecha": "2026-12-02 21:33",
+  "concepto": "rebi-oferta-falsa",
+  "tema": "rosa",
+  "categoria": "Juguetes",
+  "archivo": "video-20261202-2131.mp4",
+  "rebi": "mujer",
+  "buffer": {
+   "tiktok": "6b10e2f76393f7b525d729af",
+   "facebook": "6b10e3026393f7b525d72d2c",
+   "instagram": "6b10e309d3dcc50e950f5d4b"
+  },
+  "errores": []
+ },
+ {
+  "fecha": "2026-12-02 21:34",
+  "concepto": "carrusel",
+  "tema": "azul",
+  "categoria": "",
+  "archivo": "carrusel-20261202-2132-1.jpg",
+  "rebi": "",
+  "buffer": {
+   "tiktok": "6b10e31529c7a3183cc6f1fb",
+   "facebook": "6b10e31f5b599d9ceaa406b5",
+   "instagram": "6b10e32a5b599d9ceaa409b7"
+  },
+  "errores": []
  }
 ]

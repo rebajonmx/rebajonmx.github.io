@@ -1,13 +1,13 @@
 # Estado de Rebajón MX: 🟡 BIEN, CON AVISOS
 
-Última revisión automática: 2026-12-02 09:16 (hora CDMX)
+Última revisión automática: 2026-12-02 21:34 (hora CDMX)
 
 ## Avisos
 - 🟡 51 ofertas con precio por vencer (actualiza sus precios en links.txt): Samsung Galaxy A16 · 128 GB, 4 GB RAM, Smart TV 32" TFL con Android TV, Bocina Bluetooth Aiwa 20 W, resistente al agua, Barra de sonido 160 W con subwoofer, Power bank 42,000 mAh con carga rápida 66 W
 
 ## Correcto
 - 🟢 Página en línea con la fecha de hoy.
-- 🟢 Video del turno en la página: video-20261202-0913.mp4 (HTTP 200).
+- 🟢 Video del turno en la página: video-20261202-2131.mp4 (HTTP 200).
 - 🟢 Publicado en redes vía Buffer.
 - 🟢 49 ofertas vigentes.
 - 🟢 49/49 links de afiliado abren Mercado Libre con tu código de afiliado (blsa6633152).
@@ -16,6 +16,8 @@
 
 | Fecha | Concepto | Color | Redes | Errores |
 |---|---|---|---|---|
+| 2026-12-02 21:34 | carrusel | azul | tiktok, facebook, instagram | 0 |
+| 2026-12-02 21:33 | rebi-oferta-falsa (Rebi mujer) | rosa | tiktok, facebook, instagram | 0 |
 | 2026-12-02 09:15 | rebi-presenta (Rebi hombre) | azul | tiktok, facebook, instagram | 0 |
 | 2026-12-01 21:20 | carrusel | rosa | tiktok, facebook, instagram | 0 |
 | 2026-12-01 21:20 | rebi-califica (Rebi mujer) | blanco | tiktok, facebook, instagram | 0 |
@@ -24,12 +26,10 @@
 | 2026-11-30 21:11 | top-categoria | rosa | tiktok, facebook, instagram | 0 |
 | 2026-11-30 08:27 | tecnologia-top | blanco | tiktok, facebook, instagram | 0 |
 | 2026-11-29 20:25 | carrusel | azul | tiktok, facebook, instagram | 0 |
-| 2026-11-29 20:24 | regalos-para-ella | rosa | tiktok, facebook, instagram | 0 |
-| 2026-11-29 08:02 | pov-buen-fin | blanco | tiktok, facebook, instagram | 0 |
 
-Rebi (voz que se alterna para comparar): hombre: 10, mujer: 9
+Rebi (voz que se alterna para comparar): hombre: 10, mujer: 10
 
-Publicaciones por color: azul: 26, blanco: 26, rosa: 25
+Publicaciones por color: azul: 27, blanco: 26, rosa: 26
 
 Para comparar resultados, mira las visualizaciones de cada video en Buffer (Analytics) o en cada red,
 y cruza con esta tabla (concepto y color). Guía: docs/MANUAL.md → Métricas.
