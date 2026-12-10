@@ -1,8 +1,9 @@
 # Estado de Rebajón MX: 🔴 REVISAR
 
-Última revisión automática: 2026-12-09 08:52 (hora CDMX)
+Última revisión automática: 2026-12-09 20:51 (hora CDMX)
 
 ## Problemas
+- 🔴 Video del turno en la página: video-20261209-2050.mp4 (HTTP 404).
 - 🔴 Solo hay 0 ofertas vigentes: agrega links en data/links.txt.
 
 ## Avisos
@@ -10,8 +11,6 @@
 
 ## Correcto
 - 🟢 Página en línea con la fecha de hoy.
-- 🟢 Video del turno en la página: video-20261209-0850.mp4 (HTTP 200).
-- 🟢 Publicado en redes vía Buffer.
 - 🟢 0/0 links de afiliado abren Mercado Libre con tu código de afiliado ().
 
 ## Últimas publicaciones
