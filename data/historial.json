@@ -1518,5 +1518,19 @@
    "instagram": "6b2574f581f4f96425dd3ec0"
   },
   "errores": []
+ },
+ {
+  "fecha": "2026-12-18 23:59",
+  "concepto": "detector-descuento-falso",
+  "tema": "blanco",
+  "categoria": "",
+  "archivo": "video-20261218-2358.mp4",
+  "rebi": "",
+  "buffer": {
+   "tiktok": "6b261d3db69b913abba570c0",
+   "facebook": "6b261d474d1fecd24a8c2443",
+   "instagram": "6b261d50a35e6e409da2f0fc"
+  },
+  "errores": []
  }
 ]
