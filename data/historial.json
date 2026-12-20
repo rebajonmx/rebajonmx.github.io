@@ -1546,5 +1546,19 @@
    "instagram": "6b26bf2fc7a6e541bdda3228"
   },
   "errores": []
+ },
+ {
+  "fecha": "2026-12-19 23:59",
+  "concepto": "rebi-oferta-falsa",
+  "tema": "azul",
+  "categoria": "",
+  "archivo": "video-20261219-2357.mp4",
+  "rebi": "mujer",
+  "buffer": {
+   "tiktok": "6b276e918853afb10b0e5a9e",
+   "facebook": "6b276e9c544619e160e71759",
+   "instagram": "6b276ea3ba690c34a122ded7"
+  },
+  "errores": []
  }
 ]
