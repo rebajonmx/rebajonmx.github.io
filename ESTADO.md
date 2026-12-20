@@ -1,6 +1,6 @@
 # Estado de Rebajón MX: 🔴 REVISAR
 
-Última revisión automática: 2026-12-19 23:59 (hora CDMX)
+Última revisión automática: 2026-12-20 11:39 (hora CDMX)
 
 ## Problemas
 - 🔴 Solo hay 0 ofertas vigentes: agrega links en data/links.txt.
@@ -10,7 +10,7 @@
 
 ## Correcto
 - 🟢 Página en línea con la fecha de hoy.
-- 🟢 Video del turno en la página: video-20261219-2357.mp4 (HTTP 200).
+- 🟢 Video del turno en la página: video-20261220-1137.mp4 (HTTP 200).
 - 🟢 Publicado en redes vía Buffer.
 - 🟢 0/0 links de afiliado abren Mercado Libre con tu código de afiliado ().
 
@@ -18,6 +18,7 @@
 
 | Fecha | Concepto | Color | Redes | Errores |
 |---|---|---|---|---|
+| 2026-12-20 11:39 | checklist-antes-de-pagar | blanco | tiktok, facebook, instagram | 0 |
 | 2026-12-19 23:59 | rebi-oferta-falsa (Rebi mujer) | azul | tiktok, facebook, instagram | 0 |
 | 2026-12-19 11:30 | por-que-confiar | rosa | tiktok, facebook, instagram | 0 |
 | 2026-12-18 23:59 | detector-descuento-falso | blanco | tiktok, facebook, instagram | 0 |
@@ -27,11 +28,10 @@
 | 2026-12-17 00:58 | rebi-oferta-falsa (Rebi mujer) | azul | tiktok, facebook, instagram | 0 |
 | 2026-12-16 15:34 | por-que-confiar | rosa | tiktok, facebook, instagram | 0 |
 | 2026-12-16 06:10 | detector-descuento-falso | blanco | tiktok, facebook, instagram | 0 |
-| 2026-12-16 00:23 | compra-segura | azul | tiktok, facebook, instagram | 0 |
 
 Rebi (voz que se alterna para comparar): hombre: 16, mujer: 16
 
-Publicaciones por color: azul: 38, blanco: 37, rosa: 37
+Publicaciones por color: azul: 38, blanco: 38, rosa: 37
 
 Para comparar resultados, mira las visualizaciones de cada video en Buffer (Analytics) o en cada red,
 y cruza con esta tabla (concepto y color). Guía: docs/MANUAL.md → Métricas.
