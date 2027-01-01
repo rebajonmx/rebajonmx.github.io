@@ -1882,5 +1882,19 @@
    "instagram": "6b36ba9de2ea5b48367d6545"
   },
   "errores": []
+ },
+ {
+  "fecha": "2027-01-01 01:56",
+  "concepto": "rebi-oferta-falsa",
+  "tema": "azul",
+  "categoria": "",
+  "archivo": "video-20270101-0154.mp4",
+  "rebi": "mujer",
+  "buffer": {
+   "tiktok": "6b375c1c392b2fb2d39331d0",
+   "facebook": "6b375c2685d68a419c1520b4",
+   "instagram": "6b375c314ded4d9c91d3926f"
+  },
+  "errores": []
  }
 ]
